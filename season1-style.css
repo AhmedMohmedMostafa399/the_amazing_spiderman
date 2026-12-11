@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+html{
+    scroll-behavior: smooth;
+}
+img{
+    display: block;
+    margin: 0 auto;
+}
+.top-bar{
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    margin: 0;
+    gap: 35px;
+    flex-wrap: wrap;
+    background-color: rgb(80, 79, 79);
+    
+}
+.top-bar a{
+    font-size: 20px;
+    color: rgb(5, 5, 68);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgb(9, 9, 158);
+    transition: transform 0.3 ease;
+
+}
+.top-bar a:hover{
+    transform: scale(1.04);
+    color: white;
+    background-color: rgb(5, 5, 68);
+}
