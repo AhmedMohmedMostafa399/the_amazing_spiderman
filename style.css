@@ -1,0 +1,54 @@
+html{
+    background-color: black;
+}
+.top-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    margin: 0;
+}
+body{
+    background-image: url(https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaG_ZXJU5fg9ReGyy9I_AUUyfyLyL-7Al4UFLVu0S0o0Ire7GYUOSXfS_qqTkTDsL1kXYD-lm1SXd3e8qw8zC-k3pnIWXX5xgN5a.jpg?r=e8b);
+    background-size: cover;
+    color: white;
+    margin: 0;
+}
+img{
+    border-radius: 5px;
+}
+.seasons{
+    font-size: 20px;
+    border-radius: 5px;
+    display: flex;
+    font-family: 'Courier New', Courier, monospace;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.season1{
+    padding: 20px;
+    background-color: rgb(8, 15, 55);
+    border-radius: 5px;
+    width: 510px;
+    margin: 10px;
+    box-shadow: 0 12px 30px rgb(19, 36, 133);
+    transition: transform 0.3 ease;
+}
+.season1:hover{
+    transform: scale(1.02);
+}
+.season2{
+    padding: 20px;
+    background-color: rgb(46, 5, 5);
+    width: 510px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 12px 30px rgb(102, 23, 23);
+    transition: transform 0.3 ease;
+}
+.season2:hover{
+    transform: scale(1.02);
+}
