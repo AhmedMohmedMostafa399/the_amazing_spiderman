@@ -35,7 +35,7 @@ img{
     width: 510px;
     margin: 10px;
     box-shadow: 0 12px 30px rgb(19, 36, 133);
-    transition: transform 0.3 ease;
+    transition: all 0.3s ease;
 }
 .season1:hover{
     transform: scale(1.02);
@@ -47,7 +47,7 @@ img{
     margin: 10px;
     border-radius: 5px;
     box-shadow: 0 12px 30px rgb(102, 23, 23);
-    transition: transform 0.3 ease;
+    transition: transform 0.3s ease;
 }
 .season2:hover{
     transform: scale(1.02);

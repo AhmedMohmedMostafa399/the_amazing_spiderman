@@ -1,7 +1,7 @@
 body{
     background-color: black;
     margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: white;
 }
 html{
@@ -21,22 +21,108 @@ img{
     margin: 0;
     gap: 35px;
     flex-wrap: wrap;
-    background-color: rgb(80, 79, 79);
+    background-color: #0f172a;
     
 }
 .top-bar a{
-    font-size: 20px;
-    color: rgb(5, 5, 68);
+    font-size: 30px;
+    color: #0f172a;
     text-decoration: none;
     padding: 10px 20px;
     border-radius: 5px;
     background-color: white;
-    box-shadow: 0 4px 8px rgb(9, 9, 158);
-    transition: transform 0.3 ease;
-
+    box-shadow: 0 4px 8px #0f172a;
+    transition: all 0.3s ease;
 }
 .top-bar a:hover{
     transform: scale(1.04);
     color: white;
-    background-color: rgb(5, 5, 68);
+    background-color:#38bdf8;
+}
+h1{
+    background-color:#0f172a ;
+    border-top: 5px solid;
+    border-color: #38bdf8;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 35px;
+    text-align: center;
+}
+#About p, #About ul{
+    font-size: 25px;
+}
+#About{
+    display: flex;
+    margin: 10px;
+}
+.spidy-img{
+    margin-right: 30px;
+    margin-left: 10px;
+    border-top: 5px solid;
+    border-radius: 5px;
+    border-color: #38bdf8;
+    transition: all 0.3s ease;
+}
+.spidy-img:hover{
+    transform: scale(1.04);
+}
+#Characters{
+    display: flex;
+    margin: 10px;
+}
+#Characters p{
+    font-size: 25px;
+    margin: 5px;
+}
+h2{
+    font-size: 30px;
+    text-align: center;
+    background-color: #05070c;
+    margin-top: 0;
+    height: 50px;
+}
+.androw , .emma , .rhys{
+    margin: 15px;
+    background-color: #0f172a;
+    border-radius: 7px;
+    border-top: 5px solid;
+    border-color: #38bdf8;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+.androw{
+    background-size: contain;
+    background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.92)),
+    url("https://m.media-amazon.com/images/M/MV5BMjE2MjI2OTk1OV5BMl5BanBnXkFtZTgwNTY1NzM4MDI@._V1_.jpg");
+}
+.emma{
+    background-size:contain ;
+    background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.92)),
+    url("https://m.media-amazon.com/images/M/MV5BMjI4NjM1NDkyN15BMl5BanBnXkFtZTgwODgyNTY1MjE@._V1_.jpg");
+}
+.rhys{
+    background-size:contain ;
+    background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.92)),
+    url("https://m.media-amazon.com/images/M/MV5BMTkyMzU0NDM4Ml5BMl5BanBnXkFtZTcwMDkzMDg5Nw@@._V1_.jpg");
+}
+.androw:hover , .emma:hover , .rhys:hover{
+    transform: scale(1.04);
+}
+
+#Imdb{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    transition: all 0.3 ease;
+}
+#Imdb a{
+    color: white;
+    margin-bottom: 20px;
+}
+#Imdb a:hover{
+    color: #38bdf8;
 }
